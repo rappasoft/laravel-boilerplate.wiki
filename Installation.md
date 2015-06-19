@@ -27,6 +27,7 @@ This method makes updating much more difficult, however it is easier. Simply [do
 
 ### Environment Files
 Create a file called .env and add the following to it
+
     APP_ENV=local
     APP_DEBUG=true
     APP_URL=<YOUR URL>

@@ -1,4 +1,4 @@
-# Laravel 5.* Boilerplate (Currently 5.1.23) [Screenshots](http://imgur.com/a/uEKuq)
+## Laravel 5.* Boilerplate (Currently 5.1.23) [Screenshots](http://imgur.com/a/uEKuq)
 
 ### Beware!
 This wiki is under construction
@@ -62,4 +62,4 @@ Thanks for using this project and I hope you find it useful!
     * Events/Handlers
     * Entire application split between frontend/backend
     * Localization Throughout
-* [Changelog](#changelog)
+* [Changelog](https://github.com/rappasoft/laravel-5-boilerplate/wiki/Changelog)

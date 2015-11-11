@@ -10,7 +10,7 @@ This project is to be served as a basis for a fully fledged web application, it 
 Thanks for using this project and I hope you find it useful!
 
 ### Features
-* [Custom Access Control System](#access-control) (Authentication/Users/Roles/Permissions)
+* [Custom Access Control System](https://github.com/rappasoft/laravel-5-boilerplate/wiki/2.-Access-Control) (Authentication/Users/Roles/Permissions)
     * Register/Login/Logout/Password Reset
     * Third party login (Github/Facebook/Twitter/Google)
     * Account Confirmation By E-mail

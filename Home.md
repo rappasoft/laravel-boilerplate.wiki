@@ -27,7 +27,7 @@ Thanks for using this project and I hope you find it useful!
         * Create/Manage Permissions
         * Create/Manage Permission Groups
         * Manage Users Roles/Permissions
-        * Permission Dependencies - [Notes](#permission-dependencies)
+        * Permission Dependencies
 * Default Responsive Layout
 * Frontend and Backend Controllers
 * User Dashboard

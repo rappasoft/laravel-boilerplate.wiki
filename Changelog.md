@@ -1,5 +1,3 @@
-## Changelog
-
 ###1.7.2
 ```
 - Merged up to laravel commit: 8476df5c9eeb1489db64f7aa3456b38ae74d090d

@@ -9,3 +9,57 @@ This project is to be served as a basis for a fully fledged web application, it 
 
 Thanks for using this project and I hope you find it useful!
 
+### Features
+* [Custom Access Control System](#access-control) (Authentication/Users/Roles/Permissions)
+    * Register/Login/Logout/Password Reset
+    * Third party login (Github/Facebook/Twitter/Google)
+    * Account Confirmation By E-mail
+    * Resend Confirmation E-mail
+    * Login Throttling
+    * Administrator Management
+        * User Index
+        * Activate/Deactivate Users
+        * Soft & Permanently Delete Users
+        * Ban Users
+        * Resend User Confirmation E-mails
+        * Change Users Password
+        * Create/Manage Roles
+        * Create/Manage Permissions
+        * Create/Manage Permission Groups
+        * Manage Users Roles/Permissions
+        * Permission Dependencies - [Notes](#permission-dependencies)
+* Default Responsive Layout
+* Frontend and Backend Controllers
+* User Dashboard
+* Administration Dashboard with [Admin LTE](https://almsaeedstudio.com/) Theme
+* Namespaced Routes
+* Form/HTML Facades Included
+* Default Forms Converted to Form Helper Methods
+* Master Layout Files with common sections
+* Laravel Elixir 3.0
+* Elixir Compilation and Auto-Prefixation of CSS in header
+* Elixir Compilation and Auto-Prefixation of JS in footer
+* Helper functions
+* Javascript/jQuery Snippets
+* [Bootstrap 3 (LESS/SASS)](http://www.getbootstrap.com)
+* [HTML5 Boilerplate v5.0](http://www.html5boilerplate.com)
+* [Font Awesome (LESS/SASS)](http://fortawesome.github.io/Font-Awesome/)
+* Global Messages/Exception Handling
+* Form Macros (State and Country dropdowns, easy to extend)
+* [Socialite Integration](https://github.com/laravel/socialite)
+* [Laracast Generators](https://github.com/laracasts/Laravel-5-Generators-Extended)
+* [Stripe](http://stripe.com) wrapper class for easy implementation
+* [Active Menu](https://github.com/letrunghieu/active)
+* [PHP to Javascript Transformer](https://github.com/laracasts/PHP-Vars-To-Js-Transformer) - [Notes](#javascript-notes)
+* [ARCANEDEV Log Viewer](https://github.com/ARCANEDEV/LogViewer)
+* Localization to English, Spanish, French, Italian, Portuguese (Brazil), Russian, and Swedish. (So far)
+* Frontend/Backend Language Picker Menu
+* [Gravatar](https://github.com/creativeorange/gravatar)
+* Standards
+    * Clean Controllers
+    * Repository/Contract Implementations
+    * Request Classes
+    * Events/Handlers
+    * Entire application split between frontend/backend
+    * Localization Throughout
+* [Changelog](#changelog)

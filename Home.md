@@ -1,5 +1,7 @@
 # Welcome to the Laravel Boilerplate wiki!
 
+## Laravel 5.* Boilerplate (Currently 5.1.23) [Screenshots](http://imgur.com/a/uEKuq)
+
 ### Beware!
 This wiki is under construction
 The documentation in this wiki is designed for Laravel 5.1 Boilerplate.

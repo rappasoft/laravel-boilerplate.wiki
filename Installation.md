@@ -15,11 +15,11 @@ This method allows for easy upgrades to L5-Boilerplate, whilst still allowing yo
 This method makes updating much more difficult, however it is easier. Simply [download the repository](https://github.com/rappasoft/laravel-5-boilerplate/archive/master.zip) and unzip it in the correct location. Now run the Setup Commands below
 
 ### Setup Commands
-1. composer install
-2. npm install
+1. `composer install`
+2. `npm install`
 3. Create .env file (.env.example included)
-4. php artisan key:generate
-5. php artisan migrate
+4. `php artisan key:generate`
+5. `php artisan migrate`
 6. Set administrator info in UserTableSeeder.php
-7. php artisan db:seed
-8. run gulp or gulp watch (Install gulp (sudo npm install -g gulp) if needed)
+7. `php artisan db:seed`
+8. run `gulp` or `gulp watch` (Install gulp (sudo npm install -g gulp) if needed)

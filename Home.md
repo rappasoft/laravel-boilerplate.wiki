@@ -46,7 +46,7 @@ Thanks for using this project and I hope you find it useful!
 * [Laracast Generators](https://github.com/laracasts/Laravel-5-Generators-Extended)
 * [Stripe](http://stripe.com) wrapper class for easy implementation
 * [Active Menu](https://github.com/letrunghieu/active)
-* [PHP to Javascript Transformer](https://github.com/laracasts/PHP-Vars-To-Js-Transformer) - [Notes](#javascript-notes)
+* [PHP to Javascript Transformer](https://github.com/laracasts/PHP-Vars-To-Js-Transformer)
 * [ARCANEDEV Log Viewer](https://github.com/ARCANEDEV/LogViewer)
 * Localization to English, Spanish, French, Italian, Portuguese (Brazil), Russian, and Swedish. (So far)
 * Frontend/Backend Language Picker Menu

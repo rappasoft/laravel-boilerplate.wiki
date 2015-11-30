@@ -48,7 +48,7 @@ Thanks for using this project and I hope you find it useful!
 * [Active Menu](https://github.com/letrunghieu/active)
 * [PHP to Javascript Transformer](https://github.com/laracasts/PHP-Vars-To-Js-Transformer)
 * [ARCANEDEV Log Viewer](https://github.com/ARCANEDEV/LogViewer)
-* Localization to English, Spanish, French, Italian, Portuguese (Brazil), Russian, and Swedish. (So far)
+* Localization to English, Spanish, French, Italian, Polish, Portuguese (Brazil), Russian, and Swedish. (So far)
 * Frontend/Backend Language Picker Menu
 * [Gravatar](https://github.com/creativeorange/gravatar)
 * Standards

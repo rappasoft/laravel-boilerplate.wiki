@@ -51,6 +51,7 @@ Thanks for using this project and I hope you find it useful!
 * Localization to English, Spanish, French, Italian, Polish, Portuguese (Brazil), Russian, and Swedish. (So far)
 * Frontend/Backend Language Picker Menu
 * [Gravatar](https://github.com/creativeorange/gravatar)
+* [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
 * Standards
     * Clean Controllers
     * Repository/Contract Implementations

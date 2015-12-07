@@ -8,7 +8,7 @@ Thanks for using this project and I hope you find it useful!
 ### Features
 * [Custom Access Control System](https://github.com/rappasoft/laravel-5-boilerplate/wiki/2.-Access-Control) (Authentication/Users/Roles/Permissions)
     * Register/Login/Logout/Password Reset
-    * Third party login (Github/Facebook/Twitter/Google)
+    * Third party login (Github/Facebook/Twitter/Google/Linked In/BitBucket)
     * Account Confirmation By E-mail
     * Resend Confirmation E-mail
     * Login Throttling

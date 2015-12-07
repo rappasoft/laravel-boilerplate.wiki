@@ -60,4 +60,3 @@ Thanks for using this project and I hope you find it useful!
     * Events/Handlers
     * Entire application split between frontend/backend
     * Localization Throughout
-* [Changelog](https://github.com/rappasoft/laravel-5-boilerplate/wiki/Changelog)

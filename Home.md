@@ -36,8 +36,8 @@ Thanks for using this project and I hope you find it useful!
 * Elixir Compilation and Auto-Prefixation of JS in footer
 * Helper functions
 * Javascript/jQuery Snippets
-* [Bootstrap 3 (LESS/SASS)](http://www.getbootstrap.com)
-* [Font Awesome (LESS/SASS)](http://fortawesome.github.io/Font-Awesome/)
+* [Bootstrap 3](http://www.getbootstrap.com)
+* [Font Awesome](http://fortawesome.github.io/Font-Awesome/)
 * Global Messages/Exception Handling
 * Form Macros (State and Country dropdowns, easy to extend)
 * [Socialite Integration](https://github.com/laravel/socialite)

@@ -48,6 +48,7 @@ Thanks for using this project and I hope you find it useful!
 * Localization
 * [Gravatar](https://github.com/creativeorange/gravatar)
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
+* [Laravel Backup](https://github.com/spatie/laravel-backup)
 * Standards
     * Clean Controllers
     * Repository/Contract Implementations

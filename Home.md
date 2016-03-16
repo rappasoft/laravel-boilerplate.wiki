@@ -49,6 +49,7 @@ Thanks for using this project and I hope you find it useful!
 * [Gravatar](https://github.com/creativeorange/gravatar)
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
 * [Laravel Backup](https://github.com/spatie/laravel-backup)
+* [Laravel Generators](https://github.com/laracasts/Laravel-5-Generators-Extended)
 * Standards
     * Clean Controllers
     * Repository/Contract Implementations

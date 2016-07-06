@@ -1,4 +1,4 @@
-## Laravel 5.* Boilerplate, Currently 5.2.23 [Screenshots](http://imgur.com/a/uEKuq)
+## Laravel 5.* Boilerplate, Currently 5.2.39 [Screenshots](http://imgur.com/a/uEKuq)
 
 ### Introduction
 This project is to be served as a basis for a fully fledged web application, it is constantly evolving and has many contributors. It has been converted into many languages, and more are being added every month. As with any project, nothing is perfect, I made this in my spare time and while I have used it for many people, there will always be bugs. If you find a bug please make an issue, also please refrain from making issues that are specific to your project and not the boilerplate. I hope you enjoy all of the hard work I have put into this, I plan on keeping it updated but I will definitely need help if anyone is available to research issues and make pull requests to fix them. Also, don't be insulted if I refactor your code after a pull request, I like to stay organized and keep the flow of the source uniform. 
@@ -19,10 +19,8 @@ Thanks for using this project and I hope you find it useful!
         * Resend User Confirmation E-mails
         * Change Users Password
         * Create/Manage Roles
-        * Create/Manage Permissions
-        * Create/Manage Permission Groups
         * Manage Users Roles/Permissions
-        * Permission Dependencies
+        * "Login As" User
 * Default Responsive Layout
 * Frontend and Backend Controllers
 * User Dashboard
@@ -31,7 +29,7 @@ Thanks for using this project and I hope you find it useful!
 * Form/HTML Facades Included
 * Default Forms Converted to Form Helper Methods
 * Master Layout Files with common sections
-* Laravel Elixir 3.0
+* Laravel Elixir 5.0
 * Elixir Compilation and Auto-Prefixation of CSS in header
 * Elixir Compilation and Auto-Prefixation of JS in footer
 * Helper functions
@@ -50,7 +48,11 @@ Thanks for using this project and I hope you find it useful!
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
 * [Laravel Backup](https://github.com/spatie/laravel-backup)
 * [Laravel Generators](https://github.com/laracasts/Laravel-5-Generators-Extended)
+* [jQuery Datatables](https://datatables.net/)
+* Built in custom history management facade for accountability
+* Event subscribers
 * Standards
+    * PSR-2
     * Clean Controllers
     * Repository/Contract Implementations
     * Request Classes

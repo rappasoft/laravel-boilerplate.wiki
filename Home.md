@@ -51,6 +51,7 @@ Thanks for using this project and I hope you find it useful!
 * [jQuery Datatables](https://datatables.net/)
 * Built in custom history management facade for accountability
 * Event subscribers
+* [Google reCaptcha](https://github.com/ARCANEDEV/noCAPTCHA)
 * Standards
     * PSR-2
     * Clean Controllers

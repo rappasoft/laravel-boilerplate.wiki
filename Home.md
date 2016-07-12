@@ -43,7 +43,7 @@ Thanks for using this project and I hope you find it useful!
 * [PHP to Javascript Transformer](https://github.com/laracasts/PHP-Vars-To-Js-Transformer)
 * [ARCANEDEV Log Viewer](https://github.com/ARCANEDEV/LogViewer)
 * [Dynamic Breadcrumbs](http://laravel-breadcrumbs.davejamesmiller.com/en/latest/index.html)
-* Localization
+* Localization with RTL support in 9 languages so far.
 * [Gravatar](https://github.com/creativeorange/gravatar)
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
 * [Laravel Backup](https://github.com/spatie/laravel-backup)

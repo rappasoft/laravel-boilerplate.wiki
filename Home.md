@@ -50,6 +50,7 @@ Thanks for using this project and I hope you find it useful!
 * Built in custom history management facade for accountability
 * Event subscribers
 * [Google reCaptcha](https://github.com/ARCANEDEV/noCAPTCHA)
+* Vue 2.0
 * Standards
     * PSR-2
     * Clean Controllers

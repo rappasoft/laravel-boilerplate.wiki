@@ -1,4 +1,4 @@
-## Laravel 5.* Boilerplate, Currently 5.2.39 [Screenshots](http://imgur.com/a/rFv2g)
+## Laravel 5.* Boilerplate, Currently 5.3.20 [Screenshots](http://imgur.com/a/rFv2g)
 *"A thousand hour head start!" - Some guy who codes things*
 
 ### Introduction
@@ -30,7 +30,7 @@ Thanks for using this project and I hope you find it useful!
 * Form/HTML Facades Included
 * Default Forms Converted to Form Helper Methods
 * Master Layout Files with common sections
-* Laravel Elixir 5.0
+* Laravel Elixir 6.0
 * Elixir Compilation and Auto-Prefixation of CSS in header
 * Elixir Compilation and Auto-Prefixation of JS in footer
 * Helper functions
@@ -41,14 +41,11 @@ Thanks for using this project and I hope you find it useful!
 * Form Macros (State and Country dropdowns, easy to extend)
 * [Socialite Integration](https://github.com/laravel/socialite)
 * [Active Menu](https://github.com/letrunghieu/active)
-* [PHP to Javascript Transformer](https://github.com/laracasts/PHP-Vars-To-Js-Transformer)
 * [ARCANEDEV Log Viewer](https://github.com/ARCANEDEV/LogViewer)
 * [Dynamic Breadcrumbs](http://laravel-breadcrumbs.davejamesmiller.com/en/latest/index.html)
 * Localization with RTL support in 9 languages so far.
 * [Gravatar](https://github.com/creativeorange/gravatar)
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
-* [Laravel Backup](https://github.com/spatie/laravel-backup)
-* [Laravel Generators](https://github.com/laracasts/Laravel-5-Generators-Extended)
 * [jQuery Datatables](https://datatables.net/)
 * Built in custom history management facade for accountability
 * Event subscribers

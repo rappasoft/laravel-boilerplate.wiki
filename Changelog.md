@@ -1,3 +1,10 @@
+###4.1.2
+```
+- Added the welcome language blocks to the lang files to keep everything in 1 place.
+- Deleted the getLanguageBlock helper.
+- Updated old blade extend call to blade directive call.
+```
+
 ###4.1.1
 ```
 - Fix some comments in pt_BR translations.

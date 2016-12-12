@@ -1,3 +1,12 @@
+###4.1.4
+```
+- Thai language updates
+- Ability for registration to be turned on an off from .env file
+- Update to Laravel commit: d1ba0c3d0d8fce35cb03c0b0593cb7e3c35c70d1
+- Updated vendors published files minus ones we don’t need
+- Changed AppServiceProvider ‘local’ check to ‘local’ or ‘testing’
+```
+
 ###4.1.3
 ```
 - Remove getFallbackLocale helper since it is not being used.

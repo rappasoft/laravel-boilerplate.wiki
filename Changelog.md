@@ -1,3 +1,11 @@
+###4.1.3
+```
+- Remove getFallbackLocale helper since it is not being used.
+- Moved confirmed, confirmation_code, deleted_at to access migration to keep users migration like a stock Laravel installation.
+- Nullified the confirmation_code column
+- Made history assets a text type since 255 characters isn’t enough in some cases.
+```
+
 ###4.1.2
 ```
 - Added the welcome language blocks to the lang files to keep everything in 1 place.

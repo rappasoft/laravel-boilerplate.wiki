@@ -1,3 +1,11 @@
+###4.1.5
+```
+- Fix Log Viewer Update Issues
+- Partial Greek Translation Pack
+- Change FormRequest class failed validation from 403 error to a redirect with flash message.
+- Update to Laravel commit: 83b76a7f8bdd1daabcc87fa525658b6d98f53566
+```
+
 ###4.1.4
 ```
 - Thai language updates

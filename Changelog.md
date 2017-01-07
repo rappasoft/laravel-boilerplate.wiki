@@ -1,3 +1,9 @@
+###4.1.6
+```
+- Fixed placeholder on wrong DOM element
+- Added StyleCI file and applied fixes for laravel specification.
+```
+
 ###4.1.5
 ```
 - Fix Log Viewer Update Issues

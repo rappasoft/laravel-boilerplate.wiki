@@ -1,3 +1,9 @@
+###4.1.7
+```
+- French translation updates
+- Indonesian Language Pack
+```
+
 ###4.1.6
 ```
 - Fixed placeholder on wrong DOM element

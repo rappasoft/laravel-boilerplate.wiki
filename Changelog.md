@@ -1,3 +1,21 @@
+###4.2.0
+```
+- Started with fresh Laravel 5.4.8 installation
+- Moved fonts out of build and into public since they’re not versioned.
+- Removed phpunit from gulpfile(mix) since it takes forever and is annoying.
+- Update Active API
+- Update routes to take advantage of new API
+- Moved session config to session middleware and deleted misc.php config
+- Added webpack rtl plugin to take over what the gulp plugins were handling.
+- Updated datatables
+- Simplified BaseRepository
+- Fluid history API
+- Updated tests to new API (Not dusk)
+- Classes to work with foreign keys and truncating on seeders
+- Removed log viewer routes in favor of its own package routes since the config allows a middleware with the new version
+- Added methods to get users based on roles or permissions with the ability to specify the column you are searching on.
+```
+
 ###4.1.7
 ```
 - French translation updates

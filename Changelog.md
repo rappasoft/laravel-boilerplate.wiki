@@ -1,3 +1,8 @@
+###4.2.1
+```
+- Restore route syntax to Laravel 5.3 until the fluid route syntax is properly documented.
+```
+
 ###4.2.0
 ```
 - Started with fresh Laravel 5.4.8 installation

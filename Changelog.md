@@ -1,3 +1,12 @@
+###4.2.2
+```
+- Composer/Yarn update
+- Change postgres to the correct pgsql key
+- Updated to Laravel commit: c76716f228d809d24d1886c3e279d08fb8377ebc
+- Added check that won’t let people login with new social accounts if registration is disabled.
+- Disable user and resend email confirmation if the user changes their email address to anything other than what they signed up with, if change email is enabled in the first place.
+```
+
 ###4.2.1
 ```
 - Restore route syntax to Laravel 5.3 until the fluid route syntax is properly documented.

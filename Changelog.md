@@ -1,3 +1,11 @@
+###4.2.3
+```
+- Russian Language Pack
+- Test teardowns
+- Update to Laravel commit: 9ce2f8ebc9255eacb469950515606ac6cc638126
+
+```
+
 ###4.2.2
 ```
 - Composer/Yarn update

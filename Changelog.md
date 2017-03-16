@@ -1,3 +1,11 @@
+###4.2.4
+```
+- Add missing env to configs
+- Fix truncate table command for pgsql
+- Fixed route in RedirectIfAuthenticated middleware
+- Upgrade to Laravel commit: fe5146f854a6175233677f83d44519cb32079bd7
+```
+
 ###4.2.3
 ```
 - Russian Language Pack

@@ -1,3 +1,8 @@
+###4.3.0
+```
+- Limit user/role CRUD to just administrators to disallow other people from promoting their own accounts.
+```
+
 ###4.0.9
 ```
 - Session expire on browser close to true to fix remember me

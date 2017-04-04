@@ -1,3 +1,14 @@
+###4.3.0
+```
+- Removed ability for admin user with access permissions to edit their own roles.
+- Default admin to be only user with access permissions in seeder.
+- Fixed GitHub config files
+- Added session table and made default driver database, encrypt by default.
+- Added ability for people who can manage users to clear that users session if the driver is database
+- Added default ‘are you sure’ sweet alert with trans text when using links with name of ‘confirm_item’
+- User/role management only allowed by Administrators by default
+```
+
 ###4.2.4
 ```
 - Add missing env to configs

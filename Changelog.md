@@ -1,3 +1,9 @@
+###4.3.1
+```
+- Fix RTL View for log-viewer when switching to RTL language
+- Update to Laravel commit: f7b9a590f99f7248df49cf35d79b1c1f4cb8ca96
+```
+
 ###4.3.0
 ```
 - Removed ability for admin user with access permissions to edit their own roles.

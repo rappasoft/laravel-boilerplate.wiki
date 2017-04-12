@@ -1,3 +1,10 @@
+###4.3.2
+
+- Fix RTL View for log-viewer when switching to RTL language
+- Update to Laravel commit: f7b9a590f99f7248df49cf35d79b1c1f4cb8ca96
+- Update font paths
+- Default APP_KEY so that key:generate works without problem
+
 ###4.3.1
 ```
 - Fix RTL View for log-viewer when switching to RTL language

@@ -1,3 +1,19 @@
+###4.3.3
+```
+- Made routes unique
+- Update to laravel commit: 6869a880b720c4df4cacc277b0edc65949007527
+- Japanese/Chinese Simplified/Chinese Traditional) language packs by @linzhengen
+- Updated all menus to have “Current Language (English Version)” consistency.
+- Sort language dropdown in ABC order of the language name, not language code.
+- Only run some tests based on whether config options are set or not
+- French translation updates
+- Made it so you can not delete the super administrator (id 1)
+- Set max height for dashboard profile image
+- Fixed issue where editing a user and updating with empty name/email would cause an htmlentities error. Also added HTML required attributes to those fields as an additional preventative measure.
+- Fixed an issue where if a user is permanently deleted any history associated would break.
+- Put app timezone in .env file
+```
+
 ###4.3.2
 ```
 - Fix RTL View for log-viewer when switching to RTL language

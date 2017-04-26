@@ -1,3 +1,10 @@
+###4.3.4
+```
+- Updated German translations
+- Standardize use of LaravelCollective form builder functions
+- Update to laravel commit: 859479a033962c3fb986517778c4af6896e83155
+```
+
 ###4.3.3
 ```
 - Made routes unique

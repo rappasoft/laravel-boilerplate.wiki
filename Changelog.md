@@ -1,3 +1,10 @@
+###4.3.5
+```
+- Replace glob() function usage with recursive PHP functions
+- Explicitly say which data gets passed from controllers to repositories to be persisted to the database for an extra line of security.
+- Use datatables CDN
+```
+
 ###4.3.4
 ```
 - Updated German translations

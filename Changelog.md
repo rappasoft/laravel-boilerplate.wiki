@@ -1,3 +1,10 @@
+###4.3.6
+```
+- Chinese language pack updates
+- Added font import
+- Added active states to frontend navbar
+```
+
 ###4.3.5
 ```
 - Replace glob() function usage with recursive PHP functions

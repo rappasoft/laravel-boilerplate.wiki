@@ -1,3 +1,14 @@
+###4.4.0
+```
+- Composer/yarn updates
+- Add Travis CI and Coveralls (@linzhengen)
+- Move breadcrumb files as per the package documentation (@linzhengen)
+- Update to laravel commit: ba5c29459800e384465c3e5d099df4af3d0598b8
+- Added homeRoute() function that replaces any calls to a users home screen, which differs depending on their abilities. (@cheshirec7)
+- Update/improve password reset logic (@cheshirec7)
+- The single name column has been refactored to first and last name separately. Along with all associated files and tests. (@dylanharbour)
+```
+
 ###4.3.6
 ```
 - Chinese language pack updates

@@ -1,3 +1,12 @@
+###4.4.1
+```
+- Update laravel to 5.4.22 (Security Fix)
+- Update to laravel commit: 1155245a596113dc2cd0e9083603fa11df2eacd9
+- Only version assets in production
+- Fix travis-ci
+- Updates to previous first/last name update
+```
+
 ###4.4.0
 ```
 - Composer/yarn updates

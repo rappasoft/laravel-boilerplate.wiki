@@ -1,3 +1,8 @@
+###4.4.2
+```
+- Fixed socialite issue
+```
+
 ###4.4.1
 ```
 - Update laravel to 5.4.22 (Security Fix)

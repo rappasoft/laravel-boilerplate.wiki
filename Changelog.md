@@ -1,3 +1,9 @@
+###4.4.3
+```
+- Update to Laravel commit: c109a87831d86ed009da8444a1429b3fa43ef5ee
+- Update composer & yarn
+```
+
 ###4.4.2
 ```
 - Fixed socialite issue

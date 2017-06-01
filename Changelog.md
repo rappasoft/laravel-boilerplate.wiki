@@ -1,3 +1,10 @@
+###4.4.4
+```
+- Turkish Language Pack
+- Composer/yarn update
+- Update to Laravel commit: a9268c5f58e880015452a1aa7b250970f095ad54
+```
+
 ###4.4.3
 ```
 - Update to Laravel commit: c109a87831d86ed009da8444a1429b3fa43ef5ee

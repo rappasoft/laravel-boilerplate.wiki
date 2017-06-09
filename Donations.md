@@ -6,4 +6,4 @@ If you would like to help the continued efforts of this project, any size donati
 
 **BTC:** 17C8shMaDSQpQBjpZewkdHVW2ZCeS8nxqZ
 
-**DGC:** D71HxbbW32gZJPEkn49QSnZXVqXXwU3k5z
+**DGB:** D71HxbbW32gZJPEkn49QSnZXVqXXwU3k5z

@@ -6,4 +6,6 @@ If you would like to help the continued efforts of this project, any size donati
 
 **BTC:** 17C8shMaDSQpQBjpZewkdHVW2ZCeS8nxqZ
 
+**LTC:** LN9Hog9uFa2tgGxfZpw1TBQKfiYQNM7G3L
+
 **DGB:** D71HxbbW32gZJPEkn49QSnZXVqXXwU3k5z

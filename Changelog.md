@@ -1,3 +1,22 @@
+###4.5.0
+```
+- Use env() and config() instead of getenv()
+- Changed default permission in Request, override failedAuthorization
+- Config to set account to be manually confirmed. When confirmed from the backend the user receives an activation email.
+- See which social account users have linked with the ability to remove them from the backend.
+- Boolean to only allow users to have 1 active session at a time (Database driver only)
+- Truncate sessions on db:seed
+- French language updates
+- Remove any static ID’s from seeders since they confuse SQL Servers
+- Update to Laravel commit: 9fec341e55bdfe44e67a48a4e85ae3b218de867f
+- Updated Laravel Mix to 1.0, updated mix file to run. Mix file names have changed, the hash is no longer in the name, it is stored in the mix-manifest.json file in the public root. This means you won’t see a name change when running production scripts, but it also fixes the problem of duplicating files as they will now just overwrite. (https://github.com/JeffreyWay/laravel-mix/issues/860)
+- Add default page titles to frontend views
+- Added contact form
+- Change method calls to attributes in traits to properties
+- Composer update to laravel 5.4.27
+- Yarn upgrade
+```
+
 ###4.4.4
 ```
 - Turkish Language Pack

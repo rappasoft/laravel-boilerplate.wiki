@@ -1,3 +1,8 @@
+###4.5.1
+```
+- Contact form updates
+```
+
 ###4.5.0
 ```
 - Use env() and config() instead of getenv()

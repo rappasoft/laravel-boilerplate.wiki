@@ -1,3 +1,13 @@
+###4.5.2
+```
+- Removed sort column from permissions table as there is no longer a UI to manage
+- Moved logged in/out events to access login/logout methods
+- Update composer dev dependencies
+- Tell PHPUnit to stop on failure so you don’t have to read through a huge wall of text
+- Remove ID columns from user views
+- Add dismiss button to alerts
+```
+
 ###4.5.1
 ```
 - Contact form updates

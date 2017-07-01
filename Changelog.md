@@ -1,3 +1,11 @@
+###4.5.3
+```
+- Added missing line from backend header dropdown menu
+- Added test command to composer scripts in case you wanted to run it from there
+- Datatable extension script and improvements
+- AJAX loader
+```
+
 ###4.5.2
 ```
 - Removed sort column from permissions table as there is no longer a UI to manage

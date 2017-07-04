@@ -1,3 +1,11 @@
+###4.5.4 (07/03/17)
+```
+- Will start dating the changelog from this point
+- Published debugbar config, turned on explanations by default
+- Published new log view languages
+- Published mail templates
+```
+
 ###4.5.3
 ```
 - Added missing line from backend header dropdown menu

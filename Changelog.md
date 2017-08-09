@@ -1,3 +1,12 @@
+###4.5.6 (08/09/17)
+```
+- Updated FR translations
+- Translate root breadcrumbs
+- Update to Laravel 5.4.32
+- Update Yarn.lock
+- Upgrade to Laravel commit: a1ee424ac75c48724bf4efac3b4d249cecf72231
+```
+
 ###4.5.5 (07/25/17)
 ```
 - Have both addDeleteForms() function correctly no matter how Datatables is processing the data it is displaying.

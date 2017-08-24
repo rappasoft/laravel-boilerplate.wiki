@@ -1,3 +1,11 @@
+###4.5.7
+```
+- Fix AJAX spinner for smaller screens
+- Remove some readme badges for now
+- NL translation fixes
+- Update to Laravel commit: 26eed641ebf08ea417d7dc589f61f2dbc5934706
+```
+
 ###4.5.6 (08/09/17)
 ```
 - Updated FR translations

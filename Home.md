@@ -14,7 +14,11 @@ Thanks for using this project and I hope you find it useful!
     * Third party login (Github/Facebook/Twitter/Google/Linked In/BitBucket)
     * Account Confirmation By E-mail
     * Resend Confirmation E-mail
+    * Option for Manual Account Confirmation by Admin
     * Login Throttling
+    * Enable/Disable Registration
+    * Force Single Session
+    * Clear User Session
     * Administrator Management
         * User Index
         * Activate/Deactivate Users

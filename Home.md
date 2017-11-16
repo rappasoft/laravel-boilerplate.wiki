@@ -9,7 +9,7 @@ This project is to be served as a basis for a fully fledged web application, it 
 Thanks for using this project and I hope you find it useful!
 
 ### Features
-* [Custom Access Control System](https://github.com/rappasoft/laravel-5-boilerplate/wiki/2.-Access-Control) (Authentication/Users/Roles/Permissions)
+* Access Control
     * Register/Login/Logout/Password Reset
     * Third party login (Github/Facebook/Twitter/Google/Linked In/BitBucket)
     * Account Confirmation By E-mail
@@ -27,32 +27,27 @@ Thanks for using this project and I hope you find it useful!
 * Default Responsive Layout
 * Frontend and Backend Controllers
 * User Dashboard
-* Administration Dashboard with [Admin LTE](https://almsaeedstudio.com/) Theme
+* Administration Dashboard with CoreUI Theme
 * Namespaced Routes
-* Form/HTML Facades Included
 * Default Forms Converted to Form Helper Methods
 * Master Layout Files with common sections
-* Laravel Elixir 6.0
-* Elixir Compilation and Auto-Prefixation of CSS in header
-* Elixir Compilation and Auto-Prefixation of JS in footer
+* Mix Compilation and Auto-Prefixation of CSS in header
+* Mix Compilation and Auto-Prefixation of JS in footer
 * Helper functions
 * Javascript/jQuery Snippets
-* [Bootstrap 3](http://www.getbootstrap.com)
+* [Bootstrap 4](http://www.getbootstrap.com)
 * [Font Awesome](http://fortawesome.github.io/Font-Awesome/)
 * Global Messages/Exception Handling
-* Form Macros (State and Country dropdowns, easy to extend)
 * [Socialite Integration](https://github.com/laravel/socialite)
 * [Active Menu](https://github.com/letrunghieu/active)
 * [ARCANEDEV Log Viewer](https://github.com/ARCANEDEV/LogViewer)
 * [Dynamic Breadcrumbs](http://laravel-breadcrumbs.davejamesmiller.com/en/latest/index.html)
-* Localization with RTL support in 9 languages so far.
+* Localization with RTL support in 10+ languages.
 * [Gravatar](https://github.com/creativeorange/gravatar)
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
-* [jQuery Datatables](https://datatables.net/)
-* Built in custom history management facade for accountability
 * Event subscribers
 * [Google reCaptcha](https://github.com/ARCANEDEV/noCAPTCHA)
-* Vue 2.0
+* Vue
 * Standards
     * PSR-2
     * Clean Controllers

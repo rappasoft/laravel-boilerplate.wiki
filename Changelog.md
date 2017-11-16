@@ -1,3 +1,13 @@
+###5.0.1
+```
+- Remove Laravel page speed plugin as it was causing javascript issues.
+```
+
+###5.0.0
+```
+- Ground up rebuild with Laravel 5.5, Bootstrap 4, CoreUI
+```
+
 ###4.5.7
 ```
 - Fix AJAX spinner for smaller screens

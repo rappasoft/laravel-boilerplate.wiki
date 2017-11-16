@@ -1,4 +1,4 @@
-## Laravel 5.* Boilerplate [Screenshots](http://imgur.com/a/rFv2g)
+## Laravel 5.* Boilerplate
 *"A thousand hour head start!" - Some guy who codes things*
 
 [Click here for the Official Documentation](http://laravel-boilerplate.com)

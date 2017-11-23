@@ -1,3 +1,9 @@
+###5.0.2
+```
+- Included missing UserDeleted event
+- Update Vue
+```
+
 ###5.0.1
 ```
 - Remove Laravel page speed plugin as it was causing javascript issues.

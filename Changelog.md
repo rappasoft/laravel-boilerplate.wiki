@@ -1,3 +1,9 @@
+###5.0.3
+```
+- Russian/Spanish Language Updates
+- Have social active status off by default in example env
+```
+
 ###5.0.2
 ```
 - Included missing UserDeleted event

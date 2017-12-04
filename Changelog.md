@@ -1,3 +1,14 @@
+###5.0.4
+```
+- Fix issue where you couldn’t permanently delete a user with associated social accounts
+- Fix n+1 issue on Backend/Auth/UserRepository.php
+- Update German lang files
+- Fix google's no captcha validation
+- Set default avatar_type when registered/logged in via socialite
+- Nullify first/last name columns in users migration
+- Add doctrine/dbal package for database schema updates
+```
+
 ###5.0.3
 ```
 - Russian/Spanish Language Updates

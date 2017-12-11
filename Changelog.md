@@ -1,3 +1,8 @@
+###5.0.5
+```
+- Upgrade SweetAlert to SweetAlert2
+```
+
 ###5.0.4
 ```
 - Fix issue where you couldn’t permanently delete a user with associated social accounts

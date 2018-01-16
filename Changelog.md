@@ -1,3 +1,12 @@
+###5.0.6
+```
+- Update to laravel: f4cba4f2b254456645036139129142df274a1ec1
+- Add laravel IDE helper package
+- Update spanish translations
+- phpunit pretty-print
+- Hebrew language files
+```
+
 ###5.0.5
 ```
 - Upgrade SweetAlert to SweetAlert2

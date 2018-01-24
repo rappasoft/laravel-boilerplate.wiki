@@ -1,3 +1,12 @@
+###5.0.7
+```
+- New test suite without broswer kit (thanks Manuel Christlieb)
+- Default user timezone picker to env variable instead of hard coded UTC
+- Update to CoreUI 1.0.6
+- Update to Bootstrap 4 Stable
+- Add .circleci integration
+```
+
 ###5.0.6
 ```
 - Update to laravel: f4cba4f2b254456645036139129142df274a1ec1

@@ -1,3 +1,9 @@
+###5.0.8
+```
+- Added vue testing
+- Fix profile picture not showing
+```
+
 ###5.0.7
 ```
 - New test suite without broswer kit (thanks Manuel Christlieb)

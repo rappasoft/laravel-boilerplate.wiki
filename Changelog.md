@@ -1,3 +1,8 @@
+5.1.0
+```
+- Laravel 5.6 Upgrade
+```
+
 5.0.8
 ```
 - Added vue testing

@@ -1,3 +1,11 @@
+5.1.1
+```
+- Upgrade to laravel commit 324dda65ba08af0c039708b6c29c0fcb5eb99a1c
+- Fix PHP 7.2 compatibility in social auth
+- Added PHP-CS Formatter command
+- Move import custom.scss position to allow overide bootstrap more easily
+```
+
 5.1.0
 ```
 - Laravel 5.6 Upgrade

@@ -1,3 +1,11 @@
+5.1.2
+```
+- Update to laravel commit 44488acc285d3e9fd84cad2df386fb09b11b5aac
+- Rename Access Management to Access
+- Remove aside fluff content
+- Add routes to php-cs formatter
+```
+
 5.1.1
 ```
 - Upgrade to laravel commit 324dda65ba08af0c039708b6c29c0fcb5eb99a1c

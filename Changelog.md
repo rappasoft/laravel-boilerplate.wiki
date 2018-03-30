@@ -1,3 +1,9 @@
+5.1.3
+```
+- Update to laravel 584eae0191dd93b0b533ca6e289f7063208f27c3
+- Fix tests when default language changed
+```
+
 5.1.2
 ```
 - Update to laravel commit 44488acc285d3e9fd84cad2df386fb09b11b5aac

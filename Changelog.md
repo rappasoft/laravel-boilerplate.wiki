@@ -1,3 +1,12 @@
+5.1.4
+```
+- Put all controller parameters after method injections as intended from the documentation
+- Changed deletedUser route model binding to be called user and search all users regardless of status to fix the confirmed button not working on deleted users
+- Add IDE helper generation to composer post autoload dump
+- Fix backend confirmation method dispatching frontend confirmed event instead of backend confirmed event, with test.
+- Added tests for user confirmation and social management
+```
+
 5.1.3
 ```
 - Update to laravel 584eae0191dd93b0b533ca6e289f7063208f27c3

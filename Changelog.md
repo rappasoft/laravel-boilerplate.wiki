@@ -1,3 +1,15 @@
+5.1.5
+```
+- Added coverage options to composer
+- Added debugbar status to env
+- Font Awesome 5 SVG/JS! All icons converted to SVG, no more font files.
+- Make user delete sessions when permanently deleted
+- Password History (can be disabled & configured) implemented for all password change/reset/expiration functionality with tests.
+- Removed router() dependency from all translations
+- Fixed spanish translations
+- Persian language pack
+```
+
 5.1.4
 ```
 - Put all controller parameters after method injections as intended from the documentation

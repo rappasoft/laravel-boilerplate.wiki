@@ -47,7 +47,7 @@ Thanks for using this project and I hope you find it useful!
 * [Active Menu](https://github.com/letrunghieu/active)
 * [ARCANEDEV Log Viewer](https://github.com/ARCANEDEV/LogViewer)
 * [Dynamic Breadcrumbs](http://laravel-breadcrumbs.davejamesmiller.com/en/latest/index.html)
-* Localization with RTL support in 10+ languages.
+* Localization with RTL support in 15+ languages.
 * [Gravatar](https://github.com/creativeorange/gravatar)
 * [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar)
 * Event subscribers

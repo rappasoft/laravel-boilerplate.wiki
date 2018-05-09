@@ -19,6 +19,7 @@ Thanks for using this project and I hope you find it useful!
     * Enable/Disable Registration
     * Force Single Session
     * Clear User Session
+    * Configurable Password History
     * Administrator Management
         * User Index
         * Activate/Deactivate Users
@@ -40,7 +41,7 @@ Thanks for using this project and I hope you find it useful!
 * Helper functions
 * Javascript/jQuery Snippets
 * [Bootstrap 4](http://www.getbootstrap.com)
-* [Font Awesome](http://fortawesome.github.io/Font-Awesome/)
+* [Font Awesome 5](https://fontawesome.com/)
 * Global Messages/Exception Handling
 * [Socialite Integration](https://github.com/laravel/socialite)
 * [Active Menu](https://github.com/letrunghieu/active)

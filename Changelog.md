@@ -1,3 +1,14 @@
+5.1.6
+```
+- Add active status to top level links on backend sidebar when a child is selected
+- Language updates
+- Update to laravel commit: 0869d963aa96e2a9d4ab58cb451e35e9a31b07d9
+- Force creating/update of role names to be lowercase to avoid issues
+- Update phpunit pretty print to fix windows issues with php 7
+- Update breadcrumbs to new syntax (for(), $trail)
+- Add snippet to plugins.js that disables form submit buttons on submit
+```
+
 5.1.5
 ```
 - Added coverage options to composer

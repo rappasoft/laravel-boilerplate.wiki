@@ -1,3 +1,9 @@
+5.1.7
+```
+- Remove unneeded service providers from app config
+- Escape first name in drop down list in backend to prevent XSS injection
+```
+
 5.1.6
 ```
 - Add active status to top level links on backend sidebar when a child is selected

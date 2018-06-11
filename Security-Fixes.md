@@ -1,6 +1,7 @@
 5.1.7
 ```
-- Prevent XSS injection possibility from editing name from frontend and not escaping it when displaying it in the dropdown menu in the backend on the users list. https://github.com/rappasoft/laravel-5-boilerplate/commit/955235f6c4e73421ae487972bd15e8a7489172cf#diff-8ff683b4970e815ccb67de80f005d34aR151
+- Prevent XSS injection possibility from editing name from frontend and not escaping it when displaying it in the dropdown menu in the backend on the users list. 
+https://github.com/rappasoft/laravel-5-boilerplate/commit/955235f6c4e73421ae487972bd15e8a7489172cf#diff-8ff683b4970e815ccb67de80f005d34aR151
 ```
 
 4.3.0

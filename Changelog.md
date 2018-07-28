@@ -1,3 +1,10 @@
+5.1.8
+```
+- Updated some translations
+- Laravel self-diagnosis package
+- Updated to laravel commit: 8512ad31810439515d100f790363148d32e390c1
+```
+
 5.1.7
 ```
 - Remove unneeded service providers from app config

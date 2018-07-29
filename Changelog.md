@@ -1,3 +1,9 @@
+5.1.10
+```
+- Add last login time and ip address to users
+- Add missing info to users view
+```
+
 5.1.9
 ```
 - Remove unneeded link

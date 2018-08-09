@@ -1,3 +1,13 @@
+5.1.11
+```
+- Added stronger password validation through the use of the rule class
+- Added rule via plugin that checks if a password being used has been seen in a data breach
+- Remove unused history file
+- Fixed some translations
+- Font awesome upgrades
+- Remove manual timezone setting and use the timezone of the users IP address
+```
+
 5.1.10
 ```
 - Add last login time and ip address to users

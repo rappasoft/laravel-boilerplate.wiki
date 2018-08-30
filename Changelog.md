@@ -1,3 +1,12 @@
+5.1.12
+```
+- CoreUI loaded via NPM
+- JS changes/improvements
+- pt-BR updates
+- Make social token text column because Facebook token lengths vary
+- Upgrade to laravel commit 289b1457317a08813b8998a9a225535926bd90ee
+```
+
 5.1.11
 ```
 - Added stronger password validation through the use of the rule class

@@ -1,3 +1,8 @@
+5.2.0
+```
+- Laravel 5.7
+```
+
 5.1.12
 ```
 - CoreUI loaded via NPM

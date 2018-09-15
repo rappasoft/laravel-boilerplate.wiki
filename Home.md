@@ -36,8 +36,7 @@ Thanks for using this project and I hope you find it useful!
 * Namespaced Routes
 * Default Forms Converted to Form Helper Methods
 * Master Layout Files with common sections
-* Mix Compilation and Auto-Prefixation of CSS in header
-* Mix Compilation and Auto-Prefixation of JS in footer
+* Versioned CSS/JS Files
 * Helper functions
 * Javascript/jQuery Snippets
 * [Bootstrap 4](http://www.getbootstrap.com)

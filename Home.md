@@ -1,4 +1,4 @@
-## Laravel 5.6 Boilerplate
+## Laravel 5.7 Boilerplate
 
 [Click here for the Official Documentation](http://laravel-boilerplate.com)
 
@@ -28,6 +28,7 @@ Thanks for using this project and I hope you find it useful!
         * Create/Manage Roles
         * Manage Users Roles/Permissions
         * "Login As" User
+        * Kill User Session
 * Default Responsive Layout
 * Frontend and Backend Controllers
 * User Dashboard

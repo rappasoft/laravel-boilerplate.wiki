@@ -1,3 +1,10 @@
+5.2.2
+```
+- Update to Laravel Commit: c9e612f51026ecdeb0f5b13e9d8f4322dceefec7
+- Update repository scopes
+- Fix some icons
+```
+
 5.2.1
 ```
 - NPM Fix

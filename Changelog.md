@@ -1,3 +1,9 @@
+5.2.3
+```
+- Upgrade to Laravel commit: c09519f547ae7a97eb26433f159cd81b8753e666
+- Convert all validation to array syntax
+```
+
 5.2.2
 ```
 - Update to Laravel Commit: c9e612f51026ecdeb0f5b13e9d8f4322dceefec7

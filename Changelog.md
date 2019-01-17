@@ -1,3 +1,12 @@
+5.2.4
+```
+- Update to laravel commit: 915667a8d5fa31e7d35b617f64c47ab67a64a171
+- Ukrainian Language Pack
+- Other Language Updates
+- Set password changed at timestamp when user resets password
+- Fix tests when PASSWORD_EXPIRES_DAYS=false
+```
+
 5.2.3
 ```
 - Upgrade to Laravel commit: c09519f547ae7a97eb26433f159cd81b8753e666

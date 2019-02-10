@@ -1,3 +1,11 @@
+5.2.5
+```
+- Update to Laravel commit: 2a1f3761e89df690190e9f50a6b4ac5ebb8b35a3
+- Added `.default` to Vue component requires
+- Fix `Cannot find module 'babel-preset-env'`
+- Fix Duplicate Element Issue in Browser Console
+```
+
 5.2.4
 ```
 - Update to laravel commit: 915667a8d5fa31e7d35b617f64c47ab67a64a171

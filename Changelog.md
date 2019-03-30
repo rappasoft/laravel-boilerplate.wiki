@@ -1,3 +1,42 @@
+5.3.0
+```
+- Upgrade to Laravel 5.8
+- Upgrade to phpunit 8.0
+- Upgrade to phpunit-results-printer 0.26.1
+- Upgrade to log viewer 4.7
+- Upgrade to nocaptcha 9.*
+- Upgrade to socialite 4.1
+- Upgrade to spatie/permission to 2.36
+- Upgrade to Laravel Dump Server 1.2
+- Upgrade to debugbar 3.2
+- Upgrade to ide-helper 2.6
+- Upgrade password validation rule to fix ca-cert.json issue
+- Upgrade SweetAlert
+- Upgrade Bootstrap
+- Update to Laravel commit: 3886012c0f3ad5653d9d5138530f3fc4276eaf93
+- Remove BladeServiceProvider and register in the boot method of AppServiceProvider as per 5.8 docs
+- Use assertStringContainsString instead of assertContains to make all current tests pass
+- Laravel 5.8 uses bigIncrements as default for the users table so the foreign keys had to be converted to bigIntegers
+- Remove webpatser/laravel-uuid and convert UUID functions to Laravel 5.8’s built in UUID package from Ramsey
+- Remove unneeded laravel-blade directives package
+- Set resource root in webpack
+- Remove withInput parameter in GeneralException since it is covered by the dontReport property of the parent class
+- Don’t report GeneralException errors
+- Add new ReportableException class to throw when you want it to be logged, one of the two can be extended to add new exceptions that you either do or do not want logged. Both still redirect with the flash message.
+- Replace recaptcha with invisible recaptcha
+- Added optional captcha to contact form
+- Updated single login to use features with AuthenticateMiddleware to work with every driver as well as logout users on other devices
+- Remove Session model because it’s only good for one driver and the user can create it if they need it
+- Include redis by default
+- Add laravel auditing to certain models, UI is up to person creating the project
+- Change Clear Session button to be driver agnostic, sets a flag that triggers part of the web middleware to force the user to log out
+- Remove boilerplate html from CoreUI
+- Fix: Socially logged in users get assigned the default role
+- Load helpers with service provider instead of composer which allows better organization,  give all existing helper files a Helper postfix
+- Use casts property on User model and refactor
+- Fix yarn tests
+```
+
 5.2.5
 ```
 - Update to Laravel commit: 2a1f3761e89df690190e9f50a6b4ac5ebb8b35a3

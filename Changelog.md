@@ -1,3 +1,8 @@
+5.3.1
+```
+- PR: https://github.com/rappasoft/laravel-5-boilerplate/pull/1221
+```
+
 5.3.0
 ```
 - Upgrade to Laravel 5.8

@@ -1,3 +1,9 @@
+5.3.2
+```
+- Replace simple line icons with font awesome
+- Update and run php-cs-fixer
+```
+
 5.3.1
 ```
 - PR: https://github.com/rappasoft/laravel-5-boilerplate/pull/1221

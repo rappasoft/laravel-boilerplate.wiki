@@ -1,3 +1,18 @@
+```
+5.3.3
+- Update Dutch language files
+- Added shouldDiscoverEvents but default to false
+- Upgrade to Laravel commit: 3995828c13ddca61dec45b8f9511a669cc90a15c
+- Composer update
+- Add missing tooltip call to plugins.js
+- SESSION_ENCRYPT env wasn’t hooked up to session config
+- Default send confirmation email on new users to off since confirmed is defaulted to on
+- Move log viewer links under isAdmin
+- Execute SubstituteBindings after LocaleMiddleware
+- Fix Google analytics add on
+- Fix redis default in env file
+```
+
 5.3.2
 ```
 - Replace simple line icons with font awesome

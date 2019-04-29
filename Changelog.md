@@ -1,3 +1,8 @@
+5.3.4
+```
+- Added demo mode that anyone can use to give demos of their application without worrying about users altering data.
+```
+
 ```
 5.3.3
 - Update Dutch language files

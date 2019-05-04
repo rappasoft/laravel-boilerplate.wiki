@@ -1,3 +1,8 @@
+5.3.5
+```
+- Fix jQuery vulnerability. 
+```
+
 5.3.4
 ```
 - Added demo mode that anyone can use to give demos of their application without worrying about users altering data.

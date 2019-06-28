@@ -1,3 +1,9 @@
+5.3.6
+```
+- Update to Laravel commit ebc6f6e2c794b07c6d432483fd654aebf2ffe222
+- Update frontend dependencies
+```
+
 5.3.5
 ```
 - Fix jQuery vulnerability. 
